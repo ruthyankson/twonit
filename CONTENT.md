@@ -29,7 +29,7 @@ full stop, colon or brackets instead, whichever reads most naturally.
 
 **Eyebrow:** Open to dressmakers, tailors & customers everywhere
 
-**Headline:** Get custom work right, together.
+**Headline:** Get custom work right. Together.
 
 **Body:** Twonit brings customers and artisans into one shared workspace
 to record requirements, confirm specifications, manage changes and track

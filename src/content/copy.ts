@@ -29,7 +29,7 @@ export const appLinks = {
 
 export const hero = {
   eyebrow: "Open to dressmakers, tailors & customers everywhere",
-  headline: "Get custom work right, together.",
+  headline: "Get custom work right. Together.",
   body: "Twonit brings customers and artisans into one shared workspace to record requirements, confirm specifications, manage changes and track custom garment orders from start to finish.",
   primaryCta: "Get started free",
   primaryHref: "https://app.twonit.com",
