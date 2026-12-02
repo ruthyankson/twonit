@@ -10,7 +10,8 @@ import BrandLockup from "./BrandLockup";
 // so it's used in the light-background Nav. Dark backgrounds (the
 // Footer) set the wordmark in cream instead, since plum text would
 // disappear against the plum-900 footer background -- the icon mark's
-// own gradient stays legible on both.
+// own gradient stays legible on both. The footer uses the one-colour
+// cream version (icon included) so the whole logo stands out on plum.
 
 export function LogoLockup({ className = "h-8" }: { className?: string }) {
   return (
@@ -26,6 +27,7 @@ export function LogoOnDark({ className = "h-8" }: { className?: string }) {
     <BrandLockup
       className={`${className} w-auto text-cream-50`}
       idPrefix="site-footer"
+      mono
     />
   );
 }
