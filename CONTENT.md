@@ -11,6 +11,9 @@ order") where someone meets the idea for the first time: headlines, the
 first mention in a section, and link previews. After that, plain
 "order" is fine, so the copy doesn't feel repetitive.
 
+**Wording note: no long dashes (—) in the site's copy.** Use a comma,
+full stop, colon or brackets instead, whichever reads most naturally.
+
 ---
 
 ## Navigation
@@ -26,7 +29,7 @@ first mention in a section, and link previews. After that, plain
 
 **Eyebrow:** Open to dressmakers, tailors & customers everywhere
 
-**Headline:** Get custom work right — together.
+**Headline:** Get custom work right, together.
 
 **Body:** Twonit brings customers and artisans into one shared workspace
 to record requirements, confirm specifications, manage changes and track
@@ -38,8 +41,8 @@ custom garment orders from start to finish.
 download needed
 
 **Image:** A customer and a dressmaker looking at a phone together,
-surrounded by fabric, a sketchbook, and a measuring tape — a speech
-bubble with a dress and one with a sewing machine connect above them
+surrounded by fabric, a sketchbook, and a measuring tape. Above them, a
+speech bubble with a dress and one with a sewing machine connect
 through a handshake. (Real asset — see TODO.md for provenance.)
 
 ---
@@ -95,7 +98,7 @@ can see what was requested, what was approved, what changed and what
 happens next.
 
 **Conceptual interface mockup shows:**
-- Order name: "Kaba & slit — Ama's order"
+- Order name: "Ama's kaba & slit"
 - Measurements — Recorded · 8 points
 - Specification — Approved by customer
 - Reference image — 1 attached
@@ -187,10 +190,10 @@ of the wider market.
 ## Beyond tailoring
 
 **Eyebrow:** Beyond tailoring
-**Headline:** Custom garments are where we're starting — not where we stop.
+**Headline:** Custom garments are where we're starting, not where we stop.
 
-**Body:** The underlying problem — two people needing to agree on
-exactly what's being made — shows up anywhere custom work happens. Once
+**Body:** Wherever custom work happens, two people need to agree on
+exactly what's being made. Once
 Twonit is solid for dressmakers, tailors, and their customers, the same
 idea should hold up elsewhere.
 
@@ -205,7 +208,7 @@ build, not industries Twonit currently supports.
 ## Get started
 
 **Eyebrow:** Get started
-**Headline:** Try Twonit today — it's free.
+**Headline:** Try Twonit today. It's free.
 
 **Body:** Twonit opens in your phone's browser, wherever you are. Sign
 in with your email, and you're ready to record or request your first

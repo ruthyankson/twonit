@@ -29,7 +29,7 @@ export const appLinks = {
 
 export const hero = {
   eyebrow: "Open to dressmakers, tailors & customers everywhere",
-  headline: "Get custom work right — together.",
+  headline: "Get custom work right, together.",
   body: "Twonit brings customers and artisans into one shared workspace to record requirements, confirm specifications, manage changes and track custom garment orders from start to finish.",
   primaryCta: "Get started free",
   primaryHref: "https://app.twonit.com",
@@ -38,7 +38,7 @@ export const hero = {
   // Under the buttons.
   note: "Free while in pilot · Works in any browser · No download needed",
   imageAlt:
-    "A customer and a dressmaker looking at a phone together, surrounded by fabric, a sketchbook, and a measuring tape — a speech bubble with a dress and one with a sewing machine connect above them through a handshake, illustrating two sides reaching one shared understanding.",
+    "A customer and a dressmaker looking at a phone together, surrounded by fabric, a sketchbook, and a measuring tape. Above them, a speech bubble with a dress and one with a sewing machine connect through a handshake, illustrating two sides reaching one shared understanding.",
 };
 
 export const problem = {
@@ -111,7 +111,7 @@ export const sharedTruth = {
   headline: "One order. Two sides. One shared truth.",
   body: "Every custom order has details both sides need to agree on. Twonit turns them into one shared record you can both review, so you can see what was requested, what was approved, what changed and what happens next.",
   mockup: {
-    orderName: "Kaba & slit — Ama's order",
+    orderName: "Ama's kaba & slit",
     fields: [
       { label: "Measurements", value: "Recorded · 8 points" },
       { label: "Specification", value: "Approved by customer" },
@@ -207,8 +207,8 @@ export const research = {
 
 export const beyondTailoring = {
   eyebrow: "Beyond tailoring",
-  headline: "Custom garments are where we're starting — not where we stop.",
-  body: "The underlying problem — two people needing to agree on exactly what's being made — shows up anywhere custom work happens. Once Twonit is solid for dressmakers, tailors, and their customers, the same idea should hold up elsewhere.",
+  headline: "Custom garments are where we're starting, not where we stop.",
+  body: "Wherever custom work happens, two people need to agree on exactly what's being made. Once Twonit is solid for dressmakers, tailors, and their customers, the same idea should hold up elsewhere.",
   futureExamples: [
     { label: "Tailoring", status: "current" },
     { label: "Furniture making", status: "future" },
@@ -222,7 +222,7 @@ export const beyondTailoring = {
 
 export const getStarted = {
   eyebrow: "Get started",
-  headline: "Try Twonit today — it's free.",
+  headline: "Try Twonit today. It's free.",
   body: "Twonit opens in your phone's browser, wherever you are. Sign in with your email, and you're ready to record or request your first garment order. While we're in pilot it's free, and your feedback shapes what we build next.",
   dressmakerCta: "I'm a dressmaker or tailor",
   customerCta: "I'm a customer",
